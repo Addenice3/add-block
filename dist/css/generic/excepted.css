@@ -52,7 +52,6 @@
 .ad-160-600,
 .ad-block,
 .ad-bottom,
-.ad-box:not(#ad-banner):not(:empty),
 .ad-button,
 .ad-center,
 .ad-click,
@@ -97,9 +96,9 @@
 .adMiddle,
 .adResult,
 .adSense,
-.adText
+.adText,
+.adWrap
 {display:none!important}
-.adWrap,
 .ad__item,
 .ad_banner,
 .ad_bg,
@@ -198,9 +197,9 @@
 .boxAds,
 .box_ads,
 .c-ad,
-.c-ads
+.c-ads,
+.cnx-player-wrapper
 {display:none!important}
-.cnx-player-wrapper,
 .column-ad,
 .connatix-wrapper,
 .container-ads,
@@ -290,7 +289,7 @@ div[id^="ad_position_"],
 div[id^="dfp-ad-"],
 div[id^="div-gpt-"],
 div[id^="ezoic-pub-ad-"],
-.ad-area:not(.text-ad),
+.ad-area:not(.ad-box, .text-ad),
 .ad_box:not(.text-ad),
 .sidebar-ad:not(.adsbygoogle),
 .mntl-leaderboard-spacer,
@@ -299,9 +298,9 @@ ins.adsbygoogle[data-ad-slot],
 #mplayer-embed,
 .anyClipWrapper,
 .ez-video-wrap,
-.wps-player-wrap
+.wps-player-wrap,
+a[href^="https://www.privateinternetaccess.com/"] > img
 {display:none!important}
-a[href^="https://www.privateinternetaccess.com/"] > img,
 #outbrain_widget_0,
 #taboola-below-article-1
 {display:none!important}

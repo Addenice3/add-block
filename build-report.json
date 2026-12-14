@@ -4,21 +4,21 @@
     {
       "id": "easylist",
       "title": "EasyList",
-      "version": "202611171037",
-      "sha256": "d08d9b61d12bf31d7dac590f4943d673d025d399687a0bbb1b1aab520c37450a",
+      "version": "202612142102",
+      "sha256": "f323e3e1cb07f17651274713501ff222cd339ee15cefbcec0854452470180ef5",
       "rulesetPath": "rulesets/easylist.json",
-      "filters": 77174,
+      "filters": 81392,
       "comments": 277,
-      "convertedFilters": 48678,
-      "cosmeticFilters": 24940,
-      "droppedFilters": 3556,
-      "duplicateRules": 9,
-      "rulesBeforeMerge": 48669,
-      "rules": 3851,
+      "convertedFilters": 52964,
+      "cosmeticFilters": 25084,
+      "droppedFilters": 3344,
+      "duplicateRules": 0,
+      "rulesBeforeMerge": 52964,
+      "rules": 3872,
       "regexRules": 5,
       "droppedByReason": {
         "$popup has no declarativeNetRequest equivalent": {
-          "count": 2976,
+          "count": 2766,
           "examples": [
             "&adb=y&adb=y^$popup",
             "&cbiframe=$popup",
@@ -26,7 +26,7 @@
           ]
         },
         "$document page block (abp2dnr does not convert it)": {
-          "count": 556,
+          "count": 554,
           "examples": [
             ".com/smartpop/$document",
             "/?usid=*&utid=$document",
@@ -42,17 +42,16 @@
           ]
         },
         "redirect action needs host permissions": {
-          "count": 7,
+          "count": 8,
           "examples": [
             "||2mdn.net/videoplayback/$rewrite=abp-resource:blank-mp4,domain=laurelberninteriors.com|safeframe.googlesyndication.com",
-            "||googlevideo.com/videoplayback?$rewrite=abp-resource:blank-mp4,domain=laurelberninteriors.com|safeframe.googlesyndication.com",
-            "||innovid.com/media/encoded/*.mp4$rewrite=abp-resource:blank-mp4,domain=ktla.com"
+            "||9292.nl/assets/adServer.$rewrite=abp-resource:blank-js,domain=9292.nl",
+            "||googlevideo.com/videoplayback?$rewrite=abp-resource:blank-mp4,domain=laurelberninteriors.com|safeframe.googlesyndication.com"
           ]
         },
         "modifyHeaders action needs host permissions": {
-          "count": 3,
+          "count": 2,
           "examples": [
-            "$csp=script-src 'self' 'unsafe-inline' 'unsafe-eval' https://static.filecrypt.to/js/prototype.js https://static.filecrypt.to/js/container.js https://static.filecrypt.to/js/container_utils.js https://static.filecrypt.to/js/scriptaculous/ https://static.filecrypt.to/js/container/ https://*.cutcaptcha.net https://challenges.cloudflare.com http://127.0.0.1:9666 http://cnl.filecrypt.cc:9666; connect-src 'self' https://*.cutcaptcha.net; worker-src 'self' blob:,domain=filecrypt.cc|filecrypt.co|filecrypt.to,~third-party",
             "$csp=script-src 'self' data: 'unsafe-inline' 'unsafe-hashes' 'unsafe-eval',domain=thumbs.pro",
             "||thegay.com^$csp=default-src 'self' *.ahcdn.com fonts.gstatic.com fonts.googleapis.com https://thegay.com https://tn.thegay.com 'unsafe-inline' 'unsafe-eval' data: blob:"
           ]
@@ -62,17 +61,17 @@
     {
       "id": "easyprivacy",
       "title": "EasyPrivacy",
-      "version": "202611171037",
-      "sha256": "a89b906ccefcbfceabac7f1b5ff2f670c1e634f2e34f9f5ba7740d3c1f136313",
+      "version": "202612142102",
+      "sha256": "63a9ec3bbbe1316f503086c39fd5f18e3cebeb9b2c3ef89eee54d0891399fbdf",
       "rulesetPath": "rulesets/easyprivacy.json",
-      "filters": 56683,
-      "comments": 771,
-      "convertedFilters": 56606,
-      "cosmeticFilters": 37,
-      "droppedFilters": 40,
-      "duplicateRules": 3,
-      "rulesBeforeMerge": 56603,
-      "rules": 9218,
+      "filters": 57063,
+      "comments": 779,
+      "convertedFilters": 56970,
+      "cosmeticFilters": 52,
+      "droppedFilters": 41,
+      "duplicateRules": 5,
+      "rulesBeforeMerge": 56965,
+      "rules": 9367,
       "regexRules": 6,
       "droppedByReason": {
         "unsupported option $redirect": {
@@ -110,6 +109,12 @@
             "/^https:\\/\\/cdn\\.jsdelivr\\.net\\/npm\\/[-a-z_]{4,22}@latest\\/dist\\/script\\.min\\.js$/$script,third-party"
           ]
         },
+        "unsupported option $badfilter": {
+          "count": 1,
+          "examples": [
+            "@@||ekitan.com/transit/js/ticket-analytics.js$badfilter,~third-party"
+          ]
+        },
         "unsupported option $method": {
           "count": 1,
           "examples": [
@@ -132,21 +137,21 @@
     }
   ],
   "cosmetic": {
-    "filters": 24977,
-    "used": 14141,
-    "skipped": 10836,
-    "genericSelectors": 13638,
-    "genericSelectorsWithExceptions": 303,
-    "exceptionDomains": 481,
+    "filters": 25136,
+    "used": 14136,
+    "skipped": 11000,
+    "genericSelectors": 13634,
+    "genericSelectorsWithExceptions": 302,
+    "exceptionDomains": 478,
     "hidingExceptionPatterns": 189,
     "wildcardExceptionDomainsDropped": 0,
-    "specificFilterDomains": 7967,
+    "specificFilterDomains": 8064,
     "files": 2,
     "contentScripts": 2,
-    "cssBytes": 224536,
+    "cssBytes": 224487,
     "skippedByReason": {
       "site-specific filter (Chrome: needs one content script per domain set, see DESIGN.md; Safari: in the content blocker)": {
-        "count": 10503,
+        "count": 10660,
         "examples": [
           "advfn.com###APS_300_X_600",
           "advfn.com###APS_BILLBOARD",
@@ -154,7 +159,7 @@
         ]
       },
       "extended selector (#?#, :-abp-has and the like) needs JavaScript": {
-        "count": 292,
+        "count": 296,
         "examples": [
           "discord.com#?#.wrapper__0d616:has-text(Get Reward)",
           "gamedev.net#?#.dark\\:border-gray-700:has-text(Advertisement)",
@@ -162,7 +167,7 @@
         ]
       },
       "cosmetic syntax not understood by the parser": {
-        "count": 37,
+        "count": 40,
         "examples": [
           "cyberchef.org###workspace-wrapper > [id][style*=\"height\"] {height: 100% !important}",
           "justjared.com##.banner-spacer-top {max-height: 50px !important;}",
@@ -185,23 +190,23 @@
     "rulesets": [
       {
         "id": "easylist",
-        "chromeRules": 3851,
-        "rules": 3848,
+        "chromeRules": 3872,
+        "rules": 3869,
         "regexRules": 4,
-        "unchanged": 3290,
-        "changed": 558,
+        "unchanged": 3306,
+        "changed": 563,
         "dropped": 3,
         "changesByReason": {
           "initiatorDomains renamed to domains (the name in Apple's Safari release notes)": {
-            "count": 391,
+            "count": 394,
             "examples": [
-              1436,
-              1437,
-              1494
+              1440,
+              1441,
+              1498
             ]
           },
           "resourceTypes without csp_report, object, webbundle (not resource types in Safari)": {
-            "count": 96,
+            "count": 98,
             "examples": [
               3,
               8,
@@ -228,8 +233,8 @@
             "count": 3,
             "examples": [
               13,
-              156,
-              1273
+              158,
+              1277
             ]
           },
           "dropped: only matches object, not resource types in Safari": {
@@ -242,84 +247,84 @@
           "regexFilter counted quantifiers expanded (not in Safari's documented regex syntax)": {
             "count": 2,
             "examples": [
-              2731,
-              2773
+              2751,
+              2793
             ]
           },
           "resourceTypes without csp_report (not resource types in Safari)": {
             "count": 2,
             "examples": [
-              948,
-              949
+              952,
+              953
             ]
           },
           "dropped: regexFilter uses alternation, outside Safari's documented regex syntax": {
             "count": 1,
             "examples": [
-              1281
+              1285
             ]
           },
           "resourceTypes without object (not resource types in Safari)": {
             "count": 1,
             "examples": [
-              1274
+              1278
             ]
           }
         }
       },
       {
         "id": "easyprivacy",
-        "chromeRules": 9218,
-        "rules": 9217,
+        "chromeRules": 9367,
+        "rules": 9366,
         "regexRules": 5,
-        "unchanged": 8551,
-        "changed": 666,
+        "unchanged": 8692,
+        "changed": 674,
         "dropped": 1,
         "changesByReason": {
           "initiatorDomains renamed to domains (the name in Apple's Safari release notes)": {
-            "count": 568,
+            "count": 575,
             "examples": [
-              3529,
-              3541,
-              3547
+              3560,
+              3572,
+              3575
             ]
           },
           "excludedInitiatorDomains renamed to excludedDomains (the name in Apple's Safari release notes)": {
-            "count": 75,
+            "count": 76,
             "examples": [
               9,
-              168,
-              282
+              173,
+              287
             ]
           },
           "resourceTypes without csp_report, object, webbundle (not resource types in Safari)": {
             "count": 23,
             "examples": [
-              1297,
-              1727,
-              2297
+              1313,
+              1751,
+              2326
             ]
           },
           "regexFilter counted quantifiers expanded (not in Safari's documented regex syntax)": {
             "count": 5,
             "examples": [
-              7300,
-              7301,
-              7302
+              7439,
+              7440,
+              7441
             ]
           },
           "resourceTypes without csp_report (not resource types in Safari)": {
             "count": 3,
             "examples": [
-              3113,
-              3114,
-              3115
+              3144,
+              3145,
+              3146
             ]
           },
           "dropped: regexFilter uses alternation, outside Safari's documented regex syntax": {
             "count": 1,
             "examples": [
-              7303
+              7442
             ]
           }
         }
@@ -334,15 +339,15 @@
       "js": "initiatorDomains renamed to domains in the switch rule"
     },
     "contentBlockerStats": {
-      "rules": 5847,
-      "selectors": 23852,
-      "genericSelectors": 13638,
+      "rules": 5888,
+      "selectors": 23981,
+      "genericSelectors": 13634,
       "genericRules": 134,
-      "exceptionGroups": 278,
-      "exceptionRules": 278,
-      "specificSelectors": 10214,
-      "specificGroups": 5434,
-      "specificRules": 5434,
+      "exceptionGroups": 277,
+      "exceptionRules": 277,
+      "specificSelectors": 10347,
+      "specificGroups": 5476,
+      "specificRules": 5476,
       "ignoreRules": 1,
       "hidingOffDomains": 188,
       "elemhideOffDomains": 0,
@@ -364,14 +369,14 @@
           "host": "yandex.com"
         }
       ],
-      "bytes": 1215070,
+      "bytes": 1224280,
       "specificFilters": {
-        "filters": 10503,
-        "used": 10214,
-        "skipped": 289,
+        "filters": 10660,
+        "used": 10347,
+        "skipped": 313,
         "skippedByReason": {
           "no domain a domain condition can express (example.* or a single label)": {
-            "count": 242,
+            "count": 251,
             "examples": [
               "sgcarmart##.dealer_banner",
               "ticketmaster##.kOwduY",
@@ -379,10 +384,10 @@
             ]
           },
           "selector not accepted by the validator: expected a selector": {
-            "count": 29,
+            "count": 44,
             "examples": [
-              "accuweather.com,acmemarkets.com,aiskillsnavigator.microsoft.com,boston.com,capezio.com,chime.com,costco.com,crunchyroll.com,deezer.com,delta.com,dnb.co.uk,dnb.com,dollargeneral.com,engadget.com,espn.com,eventbrite.com,filson.com,flyfrontier.com,formula1.com,geizhals.de,gladiatorgarageworks.com,harborfreight.com,hopwtr.com,jdsports.com,kkrt.com,lenscrafters.com,livewithkellyandmark.com,madewell.com,mail.yahoo.com,mazdausa.com,michaels.com,milesplit.live,monsterenergy.com,newyorker.com,norton.com,pandora.com,payment.nba.com,porsche.com,qobuz.com,rivals.com,soundcloud.com,spotify.com,subway.com,techcrunch.com,ticketmaster.*,tidal.com,tirerack.com,twitter.com,uber.com,ubereats.com,usaa.com,vimeo.com,visible.com,weather.com,wunderground.com,www.yahoo.com,x.com##+js(set, Navigator.prototype.globalPrivacyControl, false)",
-              "accuweather.com,acmemarkets.com,aiskillsnavigator.microsoft.com,boston.com,capezio.com,chime.com,costco.com,crunchyroll.com,deezer.com,delta.com,dnb.co.uk,dnb.com,dollargeneral.com,engadget.com,espn.com,eventbrite.com,filson.com,flyfrontier.com,formula1.com,geizhals.de,gladiatorgarageworks.com,harborfreight.com,hopwtr.com,jdsports.com,kkrt.com,lenscrafters.com,livewithkellyandmark.com,madewell.com,mail.yahoo.com,mazdausa.com,michaels.com,milesplit.live,monsterenergy.com,newyorker.com,norton.com,pandora.com,payment.nba.com,porsche.com,qobuz.com,rivals.com,soundcloud.com,spotify.com,subway.com,techcrunch.com,ticketmaster.*,tidal.com,tirerack.com,twitter.com,uber.com,ubereats.com,usaa.com,vimeo.com,visible.com,weather.com,wunderground.com,www.yahoo.com,x.com##+js(set, navigator.globalPrivacyControl, false)",
+              "accuweather.com,acmemarkets.com,aiskillsnavigator.microsoft.com,boston.com,capezio.com,chime.com,costco.com,crunchyroll.com,deezer.com,delta.com,dnb.co.uk,dnb.com,dollargeneral.com,engadget.com,espn.com,eventbrite.com,filson.com,flyfrontier.com,formula1.com,geizhals.de,gizmodo.com,gladiatorgarageworks.com,harborfreight.com,hopwtr.com,jdsports.com,kkrt.com,lenscrafters.com,livewithkellyandmark.com,madewell.com,mail.yahoo.com,mazdausa.com,michaels.com,milesplit.live,monsterenergy.com,newyorker.com,norton.com,pandora.com,payment.nba.com,porsche.com,qobuz.com,rivals.com,soundcloud.com,spotify.com,subway.com,techcrunch.com,ticketmaster.*,tidal.com,tirerack.com,twitter.com,uber.com,ubereats.com,usaa.com,vimeo.com,visible.com,weather.com,wunderground.com,www.yahoo.com,x.com##+js(set, Navigator.prototype.globalPrivacyControl, false)",
+              "accuweather.com,acmemarkets.com,aiskillsnavigator.microsoft.com,boston.com,capezio.com,chime.com,costco.com,crunchyroll.com,deezer.com,delta.com,dnb.co.uk,dnb.com,dollargeneral.com,engadget.com,espn.com,eventbrite.com,filson.com,flyfrontier.com,formula1.com,geizhals.de,gizmodo.com,gladiatorgarageworks.com,harborfreight.com,hopwtr.com,jdsports.com,kkrt.com,lenscrafters.com,livewithkellyandmark.com,madewell.com,mail.yahoo.com,mazdausa.com,michaels.com,milesplit.live,monsterenergy.com,newyorker.com,norton.com,pandora.com,payment.nba.com,porsche.com,qobuz.com,rivals.com,soundcloud.com,spotify.com,subway.com,techcrunch.com,ticketmaster.*,tidal.com,tirerack.com,twitter.com,uber.com,ubereats.com,usaa.com,vimeo.com,visible.com,weather.com,wunderground.com,www.yahoo.com,x.com##+js(set, navigator.globalPrivacyControl, false)",
               "madewell.com##+js(cookie-remover, dns_cookie)"
             ]
           },
@@ -425,7 +430,7 @@
             ]
           }
         },
-        "wildcardDomainsDropped": 343
+        "wildcardDomainsDropped": 353
       }
     }
   }
