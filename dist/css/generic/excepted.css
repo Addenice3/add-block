@@ -16,6 +16,7 @@
 #adcontainer,
 #adcontainer1,
 #adhesion,
+#ads-container,
 #ads-header,
 #ads-left,
 #ads-wrapper,
@@ -52,7 +53,6 @@
 .ad-160-600,
 .ad-block,
 .ad-bottom,
-.ad-box:not(#ad-banner):not(:empty),
 .ad-button,
 .ad-center,
 .ad-click,
@@ -77,6 +77,7 @@
 .ad-root,
 .ad-section,
 .ad-sidebar,
+.ad-slot,
 .ad-source,
 .ad-stickyhero,
 .ad-stickyhero--standard,
@@ -96,9 +97,9 @@
 .adLink,
 .adMiddle,
 .adResult,
-.adSense,
-.adText
+.adSense
 {display:none!important}
+.adText,
 .adWrap,
 .ad__item,
 .ad_banner,
@@ -168,6 +169,7 @@
 .adthrive-content,
 .adthrive-video-player,
 .adtitle,
+.adtop,
 .adv-banner,
 .adv-box,
 .advBox,
@@ -196,10 +198,10 @@
 .bottom_ad,
 .bottom_ad_block,
 .boxAds,
-.box_ads,
-.c-ad,
-.c-ads
+.box_ads
 {display:none!important}
+.c-ad,
+.c-ads,
 .cnx-player-wrapper,
 .column-ad,
 .connatix-wrapper,
@@ -290,17 +292,17 @@ div[id^="ad_position_"],
 div[id^="dfp-ad-"],
 div[id^="div-gpt-"],
 div[id^="ezoic-pub-ad-"],
-.ad-area:not(.text-ad),
+.ad-area:not(.ad-box, .text-ad),
 .ad_box:not(.text-ad),
 .sidebar-ad:not(.adsbygoogle),
 .mntl-leaderboard-spacer,
 ins.adsbygoogle[data-ad-client],
 ins.adsbygoogle[data-ad-slot],
 #mplayer-embed,
-.anyClipWrapper,
-.ez-video-wrap,
-.wps-player-wrap
+.anyClipWrapper
 {display:none!important}
+.ez-video-wrap,
+.wps-player-wrap,
 a[href^="https://www.privateinternetaccess.com/"] > img,
 #outbrain_widget_0,
 #taboola-below-article-1
